@@ -1,6 +1,6 @@
-import cv2
-import mediapipe as mp
-import pyautogui
+import cv2 #Downlod this module /pip install opencv-python
+import mediapipe as mp # /pip install mediapipe
+import pyautogui# /pip install pyautogui
 import math
 import time
 import os
